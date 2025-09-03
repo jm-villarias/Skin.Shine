@@ -1,0 +1,578 @@
+ body {
+  font-family: poppins;
+ }
+
+.header_container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+ 
+
+.nav-div {
+ display: flex;
+ justify-content: center;
+ margin-top: 1.5rem;
+ margin-left: auto;
+ margin-right: auto;
+ padding: 10px;
+ border-radius: 5rem;
+ letter-spacing: 2rem;
+ background-color: rgb(141, 83, 52, 100%);
+ width: 25rem;
+ }
+
+.nav-div a {
+  letter-spacing: 0.2rem;
+  font-size: 16px;
+  text-decoration: none;
+  color: rgb(255, 255, 255);
+  text-align: center;
+}
+
+.search-icon {
+  margin: 1rem;
+  height: 1rem;
+  width: auto;
+}
+
+.shop-icon {
+ margin: 1rem;
+ height: 1rem;
+ width: auto;
+}
+
+.section-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 7rem;
+}
+
+
+.image-section img {
+  height: 602px;
+  width: 491px;
+  border-radius: 50px;
+  margin-left: 7rem;
+  
+}
+
+.glow {
+  color: rgb(141, 83, 52);
+  font-size: 3rem;
+  font-family: italiana;
+}
+
+.Shine {
+  font-weight: bold;
+  
+}
+
+.description-section {
+  margin-right: 10rem;
+  margin-bottom: 20rem;
+  margin-left: 3rem;
+}
+
+.section-container button {
+  width: 10rem;
+  height: 2.5rem;
+  border-radius: 10px;
+  color: white;
+  background-color: rgb(141, 83, 52);
+  border: none;
+  font-family: italina;
+  font-size: 1rem;
+}
+
+.section-container button:hover {
+  background-color: black;
+  cursor: pointer;
+}
+
+.skincare-rec {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-left: 7rem;
+  margin-top: 7rem;
+  width: 1206px;
+  height: 395px;
+  background: url("images/Rectangle\ 83.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border-radius: 30px;
+  
+}
+
+.skincare-rec h3 {
+  font-size: 10rem;
+  font-family: italiana;
+  color: white;
+  margin-left: 33rem;
+  margin-top: 23rem;
+}
+
+.s {
+  font-family: "Love Light", Cursive;
+  font-size: 15rem;
+}
+
+
+.introduction {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 1206px;
+  height: 1049px;
+  margin-top: 4rem;
+  margin-left: 7rem;
+  flex-wrap: wrap;
+
+}
+
+.introduction div {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  width:  285px;
+  height: 310px;
+  border-radius: 30px;
+}
+
+.introduction div:hover {
+  opacity: 0.8;
+  cursor: pointer;
+}
+
+.introduction p {
+  display: flex;
+  margin-top: 25rem;
+  margin-left: 2rem;
+  font-family: italiana;
+  font-weight: 16px;
+  text-align: center;
+  color: rgb(89, 53, 53);
+  font-weight: bold;
+}
+
+.one {
+  background: url("images/first.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  
+}
+
+.two {
+  background: url("images/second.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.three {
+  background: url("images/third.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.four {
+  background: url("images/fourth.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+}
+.five {
+  margin: 2rem;
+  background: url("images/fifth.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  
+}
+
+.six {
+  margin: 2rem;
+  background: url("images/six.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  
+}
+
+.seven {
+  flex: 1;
+  margin: 1rem;
+  background: url("images/last.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  
+}
+
+.set-product {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  width: 1200px;
+  height: auto;
+  margin-left: 7rem;
+}
+
+.skincare-set {
+  display: flex;
+  width: 1200px;
+  height: 500px;
+  margin-bottom: 2rem;
+  border-radius: 30px;
+  background-image: url("images/Thoughtful\ Side\ Profile.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.skincare-set h3 {
+  font-size: 8rem;
+  font-family: italiana;
+  color: white;
+  margin-right: 20rem;
+  margin-left: 2rem;
+  margin-top: 14rem;
+
+}
+
+.Set {
+  font-family: "Love Light", Cursive;
+  font-size: 15rem;
+}
+
+.feature-container {
+  display: flex;
+  gap: 2rem;
+  margin-left: 25rem;
+  margin-bottom: 15rem;
+  
+}
+
+.feature-container div:hover {
+  opacity: 0.8;
+  cursor: pointer;
+}
+
+.feature-1 {
+  display: flex;
+  width: 456px;
+  height: 372px;
+  border-radius: 30px;
+  margin-right: 3rem;
+  background-image: url("images/freepik__the-style-is-candid-image-photography-with-natural__59318.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.feature-2 {
+  display: flex;
+  width: 456px;
+  height: 372px;
+  border-radius: 30px;
+  margin-right: 3rem;
+  background-image: url("images/freepik__the-style-is-candid-image-photography-with-natural__59317.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.feature-container h4 {
+  display: flex;
+  margin-top: 25rem;
+  margin-left: 6rem;
+  font-family: italiana;
+  font-weight: 16px;
+  text-align: center;
+  color: rgb(89, 53, 53);
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.footer-container {
+  display: flex;
+  gap: 20px;
+  background-color: rgb(255, 255, 255);
+  border-radius: 30px;
+  align-items: center;
+}
+
+.info1 {
+  flex-grow: 1;
+  font-size: 10px;
+}
+
+.info2 {
+  text-align: left;
+  margin: 2rem;
+
+}
+
+.info3, .info4, .info5 {
+  width: 300px;
+  justify-content: flex-end;
+  text-align: center;
+  align-items: center;
+  font-size: 10px;
+}
+
+
+.img-h4 {
+  display: flex;
+  color: rgb(89, 53, 53);
+  align-items: center;
+}
+
+.img-h4 img {
+  height: 5rem;
+  width: 7rem;
+  
+}
+.img-h4 h4 {
+  font-size: 30px;
+  font-family: italianna;
+  color: rgb(89, 53, 53);
+  margin: 0;
+}
+
+#footer {
+  background-color: rgb(217, 217, 217);
+  padding: 2rem;
+  font-size: 5px;
+}
+
+
+
+section,
+header,
+footer {
+  width: 100%;
+}
+
+
+@media (max-width: 768px) {
+  .nav-div {
+    display: none;
+  }
+
+  .section-container {
+    gap: 2rem;
+    margin-top: 4rem;
+    padding: 0 2rem;
+  }
+
+  .image-section img {
+    width: 360px;
+    height: auto;
+    margin-left: 0;
+  }
+
+  .description-section {
+    margin-right: 2rem;
+    margin-left: 2rem;
+    margin-bottom: 8rem;
+  }
+
+  .skincare-rec {
+    width: 100%;
+    height: 320px;
+    margin-left: 0;
+    border-radius: 24px;
+  }
+
+  .skincare-rec h3 {
+    font-size: 6rem;
+    margin-left: 0;
+    margin-top: 14rem;
+    text-align: center;
+    width: 100%;
+  }
+
+  .s {
+    font-size: 10rem;
+  }
+
+  .introduction {
+    width: 100%;
+    height: auto;
+    margin-left: 0;
+    padding: 0 2rem;
+    gap: 1rem;
+  }
+
+  .introduction div {
+    width: 45%;
+    height: 280px;
+  }
+
+  .set-product {
+    width: 100%;
+    margin-left: 0;
+    padding: 0 2rem;
+  }
+
+  .skincare-set {
+    width: 100%;
+    height: 420px;
+  }
+
+  .skincare-set h3 {
+    font-size: 6rem;
+    margin-top: 10rem;
+    margin-right: 0;
+  }
+
+  .Set {
+    font-size: 10rem;
+  }
+
+  .feature-container {
+    margin-left: 0;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .feature-1,
+  .feature-2 {
+    width: 45%;
+    height: 320px;
+    margin-right: 0;
+  }
+
+  .feature-container h4 {
+    margin-left: 3rem;
+    margin-top: 18rem;
+  }
+
+  .footer-container {
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 1rem;
+  }
+}
+
+
+@media (max-width: 480px) {
+  .header_container {
+    gap: 0.5rem;
+    padding: 0 1rem;
+  }
+
+  
+  .nav-div {
+    display: none;
+  }
+  .section-container {
+    flex-direction: column;
+    align-items: center;
+    margin-top: 2rem;
+    padding: 0 1rem;
+  }
+
+  .image-section img {
+    width: 100%;
+    max-width: 420px;
+    margin: 0 auto;
+  }
+
+  .description-section {
+    margin: 1.5rem 0 3rem;
+    text-align: left;
+  }
+
+  .section-container button {
+    width: 100%;
+    max-width: 16rem;
+  }
+
+  .skincare-rec {
+    height: 240px;
+    margin-top: 3rem;
+    border-radius: 18px;
+  }
+
+  .skincare-rec h3 {
+    font-size: 3rem;
+    margin-top: 10rem;
+  }
+
+  .s {
+    font-size: 5rem;
+  }
+
+  .introduction {
+    padding: 0 1rem;
+    gap: 1rem;
+  }
+
+  .introduction div {
+    width: 100%;
+    height: 240px;
+  }
+
+  .introduction p {
+    margin-top: 14rem;
+  }
+
+  .set-product {
+    padding: 0 1rem;
+  }
+
+  .skincare-set {
+    height: 320px;
+  }
+
+  .skincare-set h3 {
+    font-size: 3rem;
+    margin-top: 8rem;
+  }
+
+  .Set {
+    font-size: 6rem;
+  }
+
+  .feature-1,
+  .feature-2 {
+    width: 100%;
+    height: 260px;
+  }
+
+  .feature-container h4 {
+    margin-top: 14rem;
+    margin-left: 2rem;
+  }
+
+  .footer-container {
+    gap: 10px;
+  }
+
+  .info3, .info4, .info5 {
+    width: 100%;
+  }
+
+  #footer {
+    font-size: 10px;
+  }
+}
+
+
+
+
+
+
+
+
+
